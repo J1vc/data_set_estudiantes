@@ -1,0 +1,501 @@
+edad,genero,ciudad,promedio_colegio,examen_admision,notas_semestre1,nivel_socioeconomico,beca,credito,desercion
+22.0,Femenino,Barranquilla,3.99,73.0,3.46,4.0,No,Si,No
+19.0,Femenino,Malambo,4.0,29.0,2.33,6.0,No,Si,Si
+28.0,Femenino,Galapa,4.16,81.0,3.64,4.0,No,No,No
+26.0,Masculino,Galapa,2.94,16.0,3.36,6.0,No,Si,Si
+23.0,Femenino,Puerto Colombia,4.79,25.0,4.53,1.0,No,Si,Si
+28.0,Femenino,Barranquilla,3.55,7.0,2.29,3.0,No,Si,Si
+20.0,Femenino,Barranquilla,3.46,46.0,3.46,2.0,No,Si,No
+22.0,Masculino,Soledad,3.8,75.0,2.45,4.0,No,Si,No
+25.0,Femenino,Puerto Colombia,2.62,90.0,2.97,5.0,No,No,Si
+18.0,Masculino,Soledad,2.92,71.0,4.21,6.0,Si,No,No
+22.0,Femenino,Soledad,4.35,88.0,3.43,5.0,No,Si,No
+26.0,Masculino,Soledad,2.71,45.0,3.13,3.0,Si,No,No
+26.0,Masculino,Malambo,4.01,67.0,3.18,6.0,No,Si,No
+23.0,Femenino,Malambo,3.11,32.0,3.38,4.0,No,Si,No
+20.0,Masculino,Soledad,3.47,0.0,4.36,1.0,Si,Si,Si
+19.0,Femenino,Puerto Colombia,3.22,18.0,4.68,5.0,No,Si,No
+23.0,Femenino,Barranquilla,3.39,30.0,4.87,3.0,Si,Si,No
+23.0,Femenino,Puerto Colombia,4.3,79.0,4.36,4.0,Si,No,No
+18.0,Masculino,Galapa,3.24,13.0,2.95,4.0,,No,Si
+21.0,Masculino,Malambo,3.92,52.0,4.06,4.0,No,Si,No
+20.0,Femenino,Barranquilla,3.69,47.0,3.31,4.0,No,No,No
+17.0,Femenino,Barranquilla,4.16,68.0,2.76,6.0,No,Si,No
+23.0,Masculino,Galapa,4.84,89.0,4.52,4.0,Si,No,No
+27.0,Femenino,Galapa,4.33,61.0,2.12,5.0,Si,Si,No
+29.0,Femenino,Soledad,3.04,91.0,4.71,3.0,No,No,No
+42.0,Femenino,Malambo,2.58,65.0,3.38,6.0,No,Si,
+17.0,Masculino,Malambo,3.16,63.0,3.91,4.0,,Si,No
+27.0,Masculino,Puerto Colombia,3.99,69.0,3.98,2.0,No,No,No
+20.0,Masculino,Soledad,2.63,62.0,4.69,2.0,No,No,Si
+16.0,Femenino,Soledad,3.74,72.0,3.91,3.0,Si,Si,No
+27.0,Femenino,Soledad,3.99,32.0,3.84,1.0,Si,No,Si
+25.0,Femenino,Soledad,3.34,40.0,2.2,1.0,Si,Si,Si
+21.0,Masculino,Malambo,4.43,88.0,3.56,6.0,No,No,No
+28.0,Femenino,Malambo,2.77,47.0,2.45,6.0,Si,No,Si
+27.0,Femenino,Soledad,2.69,12.0,4.21,6.0,Si,Si,Si
+24.0,Femenino,Puerto Colombia,4.32,72.0,3.54,1.0,Si,No,No
+16.0,Femenino,Barranquilla,3.74,76.0,4.04,2.0,Si,No,No
+26.0,Masculino,Barranquilla,4.22,30.0,2.13,1.0,Si,Si,Si
+26.0,Masculino,Puerto Colombia,3.59,74.0,2.25,5.0,No,No,No
+25.0,Femenino,Soledad,3.12,67.0,4.15,4.0,,Si,No
+27.0,Masculino,Malambo,4.55,97.0,2.22,6.0,No,Si,No
+27.0,Masculino,Barranquilla,4.5,3.0,2.21,2.0,No,Si,Si
+29.0,Femenino,Galapa,4.24,18.0,2.04,3.0,No,Si,Si
+29.0,Femenino,Galapa,3.18,69.0,4.87,3.0,No,Si,No
+29.0,Masculino,Puerto Colombia,3.98,97.0,4.21,4.0,No,No,No
+18.0,,Soledad,3.4,,3.06,2.0,Si,Si,No
+27.0,Masculino,Barranquilla,2.73,12.0,2.89,1.0,Si,Si,Si
+22.0,Femenino,Soledad,4.79,22.0,3.05,1.0,No,No,Si
+19.0,Masculino,Barranquilla,2.84,82.0,4.32,5.0,No,No,No
+24.0,Femenino,Puerto Colombia,4.88,74.0,3.98,5.0,No,No,No
+,Masculino,Puerto Colombia,3.62,0.0,2.56,1.0,Si,Si,Si
+20.0,Masculino,Galapa,2.96,87.0,2.52,3.0,No,Si,Si
+18.0,Masculino,Soledad,3.85,53.0,2.3,6.0,Si,Si,No
+22.0,Femenino,Galapa,4.68,70.0,3.98,3.0,No,No,No
+20.0,Masculino,Soledad,4.33,88.0,4.29,5.0,Si,Si,No
+24.0,Masculino,Galapa,4.52,84.0,2.8,4.0,No,No,No
+22.0,Femenino,Malambo,4.15,14.0,2.06,1.0,Si,Si,Si
+17.0,Femenino,Malambo,4.23,64.0,2.25,5.0,No,No,No
+19.0,Masculino,Malambo,4.62,75.0,4.9,5.0,Si,Si,No
+24.0,Masculino,Malambo,3.12,70.0,,6.0,Si,Si,
+40.0,Femenino,Barranquilla,3.72,150.0,4.31,1.0,Si,Si,Si
+29.0,Femenino,Malambo,3.05,20.0,3.87,6.0,Si,No,No
+17.0,Femenino,Puerto Colombia,4.97,18.0,3.15,1.0,Si,No,Si
+25.0,Femenino,Puerto Colombia,4.86,59.0,2.62,6.0,Si,Si,No
+24.0,Femenino,Barranquilla,2.6,92.0,2.36,3.0,Si,Si,Si
+25.0,Masculino,Malambo,4.26,88.0,3.85,4.0,No,Si,No
+20.0,Femenino,Malambo,4.81,32.0,4.32,4.0,No,No,No
+17.0,Masculino,Malambo,2.95,48.0,3.93,1.0,No,Si,Si
+19.0,Masculino,Galapa,3.92,95.0,3.59,2.0,No,Si,No
+27.0,,Soledad,4.79,34.0,2.13,5.0,No,Si,Si
+47.0,Femenino,Galapa,2.58,43.0,4.91,5.0,,Si,No
+22.0,Masculino,Soledad,4.24,89.0,4.4,1.0,Si,No,No
+27.0,Masculino,Malambo,3.24,10.0,2.88,6.0,Si,No,Si
+28.0,Femenino,Malambo,4.81,98.0,4.94,2.0,Si,Si,No
+23.0,Masculino,Galapa,4.93,71.0,3.81,3.0,Si,Si,No
+18.0,Masculino,Galapa,4.86,77.0,3.75,6.0,No,No,No
+29.0,Femenino,Soledad,3.69,73.0,4.24,6.0,No,No,No
+16.0,Masculino,Puerto Colombia,4.66,65.0,4.44,1.0,No,Si,No
+19.0,Masculino,Soledad,4.61,45.0,3.97,1.0,No,No,No
+17.0,Masculino,Galapa,3.3,8.0,,5.0,Si,No,Si
+23.0,Femenino,Galapa,4.57,2.0,3.01,1.0,Si,Si,Si
+19.0,Femenino,Barranquilla,2.59,84.0,4.78,1.0,Si,No,Si
+17.0,Femenino,Galapa,3.99,25.0,2.67,1.0,No,No,Si
+29.0,Masculino,Barranquilla,3.08,71.0,3.12,5.0,Si,Si,No
+21.0,Masculino,Puerto Colombia,2.8,47.0,3.3,3.0,No,Si,No
+21.0,Femenino,Soledad,2.69,65.0,3.32,3.0,Si,No,No
+25.0,Masculino,Soledad,4.24,69.0,3.84,1.0,Si,Si,No
+19.0,Masculino,Barranquilla,3.35,27.0,4.83,5.0,No,No,No
+21.0,Femenino,Soledad,4.31,92.0,2.72,3.0,Si,Si,No
+28.0,Femenino,Galapa,2.66,25.0,2.36,6.0,Si,No,Si
+17.0,Masculino,Malambo,3.29,24.0,,3.0,No,Si,Si
+25.0,Masculino,Barranquilla,3.85,150.0,4.66,3.0,Si,No,No
+27.0,Masculino,Soledad,4.48,4.0,3.94,5.0,No,No,No
+17.0,Femenino,Barranquilla,3.3,97.0,2.86,6.0,Si,No,No
+25.0,Femenino,Barranquilla,4.06,47.0,4.45,5.0,,Si,No
+29.0,Femenino,Malambo,4.71,36.0,4.58,1.0,Si,Si,Si
+19.0,Femenino,Galapa,4.04,78.0,4.54,4.0,Si,No,No
+29.0,Masculino,Barranquilla,3.08,43.0,4.76,3.0,Si,No,No
+23.0,Femenino,Soledad,2.56,99.0,2.76,4.0,Si,Si,Si
+29.0,Femenino,Puerto Colombia,4.68,14.0,4.27,5.0,Si,Si,No
+22.0,Femenino,Barranquilla,2.55,42.0,3.38,5.0,Si,Si,No
+27.0,Femenino,Barranquilla,4.69,47.0,4.53,5.0,No,Si,
+39.0,Femenino,Malambo,3.82,86.0,4.19,4.0,No,Si,No
+29.0,Masculino,Galapa,4.85,69.0,4.33,5.0,Si,Si,No
+23.0,Masculino,Puerto Colombia,4.5,45.0,3.97,1.0,Si,No,No
+20.0,Femenino,Soledad,4.99,42.0,2.53,5.0,No,Si,No
+28.0,Masculino,Puerto Colombia,3.38,20.0,3.64,2.0,Si,No,Si
+17.0,Femenino,Soledad,4.42,22.0,4.95,4.0,Si,Si,No
+20.0,Femenino,Galapa,3.5,79.0,4.81,2.0,No,Si,No
+23.0,Masculino,Soledad,3.7,46.0,2.13,,Si,No,No
+25.0,Masculino,Malambo,4.07,14.0,2.49,1.0,Si,,Si
+24.0,Femenino,Malambo,4.68,24.0,2.4,3.0,No,Si,Si
+27.0,Femenino,Malambo,4.96,150.0,,6.0,Si,No,No
+27.0,Femenino,Malambo,,74.0,4.45,6.0,Si,No,No
+27.0,Masculino,Puerto Colombia,3.54,50.0,2.64,5.0,No,No,No
+28.0,Femenino,Galapa,3.55,14.0,3.52,1.0,Si,No,Si
+24.0,Femenino,Soledad,4.34,67.0,4.52,4.0,No,Si,No
+28.0,Femenino,Soledad,3.1,20.0,4.2,2.0,Si,No,Si
+28.0,Masculino,Malambo,2.78,12.0,3.63,2.0,Si,Si,Si
+16.0,Femenino,Malambo,3.39,85.0,3.77,2.0,No,Si,No
+24.0,Femenino,Barranquilla,3.22,18.0,3.53,4.0,No,Si,No
+22.0,Masculino,Galapa,3.24,33.0,2.89,6.0,Si,Si,Si
+24.0,Femenino,Puerto Colombia,3.08,77.0,3.7,1.0,No,No,No
+23.0,Femenino,Soledad,2.61,67.0,4.07,4.0,No,No,No
+16.0,Masculino,Barranquilla,2.54,51.0,4.62,2.0,Si,Si,Si
+27.0,Femenino,Barranquilla,4.97,26.0,3.91,5.0,Si,Si,No
+23.0,Masculino,Soledad,3.57,28.0,4.28,3.0,Si,Si,No
+23.0,Masculino,Puerto Colombia,3.46,27.0,2.48,4.0,No,Si,Si
+26.0,Femenino,Barranquilla,4.2,34.0,3.38,4.0,No,No,No
+18.0,Femenino,Barranquilla,3.05,7.0,2.03,1.0,No,Si,Si
+16.0,Femenino,Galapa,4.87,15.0,2.74,1.0,No,No,Si
+23.0,Femenino,Puerto Colombia,4.47,35.0,4.18,4.0,Si,Si,No
+18.0,Masculino,Barranquilla,2.72,29.0,4.98,2.0,No,Si,Si
+18.0,Femenino,Puerto Colombia,3.54,17.0,2.3,3.0,Si,Si,Si
+16.0,Masculino,Soledad,4.7,1.0,3.2,1.0,No,Si,Si
+26.0,Femenino,Malambo,4.86,48.0,4.4,2.0,Si,No,No
+20.0,Femenino,Barranquilla,3.67,76.0,2.61,5.0,Si,No,No
+25.0,Femenino,Galapa,4.03,3.0,3.67,1.0,Si,No,Si
+22.0,Masculino,Soledad,2.92,89.0,4.2,2.0,No,Si,Si
+25.0,Femenino,Puerto Colombia,4.98,88.0,3.85,2.0,Si,Si,No
+24.0,Femenino,Soledad,3.08,93.0,2.56,3.0,Si,No,No
+27.0,Femenino,Barranquilla,4.86,74.0,3.07,3.0,No,No,No
+22.0,Femenino,Puerto Colombia,4.12,6.0,4.35,5.0,Si,Si,No
+24.0,Masculino,Malambo,4.02,94.0,3.66,2.0,No,Si,No
+23.0,Femenino,Soledad,3.78,73.0,2.02,6.0,No,No,No
+27.0,Masculino,Barranquilla,3.08,38.0,4.28,2.0,Si,Si,Si
+17.0,Masculino,Galapa,2.94,12.0,2.11,3.0,Si,Si,Si
+16.0,Masculino,Puerto Colombia,3.05,30.0,4.24,6.0,No,No,No
+22.0,Masculino,Soledad,2.97,70.0,2.61,1.0,Si,Si,Si
+22.0,Masculino,Soledad,4.45,62.0,4.87,1.0,No,No,No
+29.0,,Malambo,3.38,55.0,3.1,4.0,No,Si,No
+23.0,Femenino,Malambo,2.64,41.0,2.98,3.0,No,No,Si
+20.0,Masculino,Galapa,4.92,60.0,2.45,4.0,Si,Si,No
+18.0,Masculino,Galapa,4.71,41.0,2.92,6.0,No,No,No
+27.0,Masculino,Barranquilla,4.82,55.0,4.63,3.0,Si,No,No
+23.0,Femenino,Barranquilla,4.99,35.0,4.99,5.0,Si,No,No
+45.0,Femenino,Galapa,2.93,83.0,3.1,2.0,Si,No,Si
+26.0,Masculino,Galapa,3.49,67.0,3.35,5.0,Si,Si,No
+18.0,Femenino,Puerto Colombia,4.4,6.0,4.17,6.0,No,Si,No
+16.0,Masculino,Malambo,4.24,53.0,4.66,3.0,Si,No,
+18.0,Masculino,Barranquilla,2.88,0.0,3.78,6.0,No,Si,Si
+20.0,Femenino,Malambo,4.54,43.0,3.17,2.0,No,Si,No
+29.0,Masculino,Malambo,3.06,44.0,3.24,1.0,Si,Si,No
+18.0,Femenino,Galapa,3.06,46.0,4.09,1.0,No,Si,No
+16.0,Femenino,Puerto Colombia,3.84,150.0,2.01,6.0,No,Si,Si
+20.0,Masculino,Soledad,3.98,21.0,3.86,4.0,Si,No,No
+25.0,Masculino,Puerto Colombia,3.95,20.0,3.07,3.0,No,No,No
+22.0,Femenino,,2.73,85.0,4.38,3.0,No,No,No
+29.0,Masculino,Malambo,4.69,91.0,2.28,1.0,No,No,Si
+22.0,Masculino,Puerto Colombia,3.16,8.0,3.76,5.0,No,Si,No
+26.0,Masculino,Barranquilla,2.82,25.0,3.44,2.0,Si,,Si
+24.0,Femenino,Malambo,4.72,8.0,3.93,5.0,No,No,No
+25.0,Femenino,Barranquilla,4.89,14.0,2.19,5.0,No,Si,Si
+25.0,Masculino,Soledad,4.66,9.0,3.74,6.0,No,Si,No
+27.0,Femenino,Malambo,4.52,87.0,3.68,1.0,No,No,No
+28.0,Femenino,Soledad,4.14,41.0,3.68,1.0,Si,Si,No
+18.0,Femenino,Malambo,3.88,71.0,3.81,1.0,No,No,No
+22.0,Femenino,Galapa,2.72,23.0,4.03,6.0,Si,No,Si
+16.0,Femenino,Puerto Colombia,3.52,79.0,4.41,4.0,No,,No
+19.0,Masculino,Galapa,3.43,,2.81,5.0,Si,Si,No
+28.0,Masculino,Soledad,3.15,25.0,4.48,6.0,Si,No,No
+19.0,Masculino,Puerto Colombia,4.31,90.0,,3.0,Si,No,
+29.0,Femenino,,3.74,36.0,2.23,2.0,Si,Si,Si
+20.0,Femenino,Puerto Colombia,2.7,67.0,2.18,4.0,Si,No,Si
+22.0,Masculino,Barranquilla,3.05,49.0,3.0,3.0,No,No,No
+22.0,Femenino,Puerto Colombia,4.21,150.0,4.35,5.0,No,No,No
+28.0,Masculino,Barranquilla,2.69,18.0,4.12,1.0,No,Si,Si
+26.0,Masculino,Puerto Colombia,4.63,99.0,4.37,5.0,Si,No,No
+28.0,Masculino,Barranquilla,3.74,59.0,3.55,6.0,No,Si,No
+19.0,Femenino,Soledad,3.7,38.0,3.32,2.0,Si,No,Si
+28.0,Femenino,Galapa,3.98,73.0,2.44,6.0,Si,Si,No
+,Masculino,Malambo,4.56,88.0,2.98,4.0,No,No,No
+26.0,Masculino,Puerto Colombia,3.37,17.0,3.3,4.0,No,Si,No
+18.0,Masculino,Galapa,4.2,150.0,2.27,2.0,Si,Si,Si
+21.0,Masculino,Malambo,3.91,35.0,2.66,3.0,Si,Si,Si
+27.0,Femenino,Malambo,3.17,73.0,3.79,3.0,No,No,No
+17.0,Femenino,Barranquilla,4.7,96.0,4.21,4.0,No,No,No
+25.0,Masculino,Soledad,4.49,54.0,5.0,4.0,No,No,No
+28.0,Masculino,Soledad,4.15,68.0,4.8,1.0,No,,No
+29.0,Femenino,Galapa,4.63,46.0,3.93,3.0,Si,No,No
+24.0,Femenino,Soledad,4.67,48.0,3.26,2.0,No,,No
+20.0,Masculino,Puerto Colombia,4.27,98.0,3.91,3.0,No,No,No
+21.0,Masculino,Soledad,4.59,97.0,4.36,1.0,No,Si,No
+27.0,Masculino,Galapa,4.24,32.0,2.36,6.0,Si,Si,Si
+27.0,Femenino,Soledad,4.2,20.0,3.23,4.0,Si,Si,No
+27.0,Femenino,Puerto Colombia,4.05,80.0,4.52,4.0,Si,No,No
+27.0,Femenino,Barranquilla,4.38,21.0,3.15,1.0,Si,No,Si
+19.0,Masculino,Galapa,2.9,47.0,3.72,2.0,No,No,Si
+29.0,Masculino,Barranquilla,4.7,36.0,3.76,4.0,Si,Si,No
+29.0,Femenino,Barranquilla,4.68,14.0,2.55,5.0,No,Si,Si
+26.0,Femenino,,2.57,34.0,3.09,4.0,No,No,Si
+25.0,Masculino,Malambo,4.56,91.0,3.0,5.0,No,No,No
+22.0,Femenino,Malambo,2.82,70.0,2.08,1.0,No,No,Si
+27.0,Femenino,Barranquilla,3.34,31.0,2.07,1.0,Si,Si,Si
+,Masculino,Galapa,4.36,10.0,4.5,4.0,Si,Si,No
+22.0,Femenino,Puerto Colombia,2.9,9.0,2.82,3.0,Si,Si,Si
+29.0,Masculino,Puerto Colombia,4.54,72.0,3.55,5.0,No,Si,No
+16.0,Masculino,Soledad,4.58,77.0,2.9,2.0,No,Si,Si
+16.0,Masculino,Galapa,3.77,76.0,4.82,4.0,No,No,No
+24.0,Masculino,Malambo,2.52,56.0,2.78,2.0,No,Si,Si
+26.0,Masculino,Barranquilla,3.22,24.0,3.29,4.0,No,Si,No
+29.0,Masculino,Soledad,4.04,1.0,4.62,3.0,Si,Si,No
+24.0,Masculino,Puerto Colombia,4.95,63.0,4.53,3.0,No,Si,No
+19.0,Femenino,Malambo,4.08,34.0,2.56,3.0,Si,Si,Si
+28.0,,Malambo,3.15,6.0,4.41,6.0,No,No,No
+24.0,Masculino,Barranquilla,4.09,84.0,3.37,3.0,No,Si,No
+18.0,Femenino,Puerto Colombia,3.85,17.0,,1.0,Si,Si,Si
+22.0,Femenino,Galapa,4.45,66.0,2.4,1.0,Si,Si,Si
+21.0,Femenino,Malambo,2.77,41.0,2.24,6.0,No,No,Si
+23.0,Masculino,Barranquilla,4.4,38.0,4.18,5.0,No,No,No
+26.0,Femenino,Galapa,3.85,40.0,3.49,2.0,No,No,No
+24.0,Masculino,Puerto Colombia,4.91,74.0,3.31,4.0,No,Si,No
+29.0,Masculino,Malambo,3.35,23.0,4.19,4.0,Si,No,No
+20.0,Masculino,Galapa,4.08,59.0,4.3,6.0,No,Si,No
+16.0,Masculino,Galapa,4.83,45.0,2.48,1.0,Si,Si,Si
+18.0,Femenino,Galapa,2.76,18.0,3.83,4.0,No,No,Si
+25.0,Femenino,Malambo,4.84,67.0,2.41,1.0,Si,Si,Si
+27.0,Masculino,Malambo,4.22,89.0,4.25,5.0,Si,Si,No
+23.0,Masculino,Soledad,2.67,41.0,3.97,2.0,No,,Si
+26.0,Masculino,Puerto Colombia,3.25,31.0,4.87,5.0,Si,No,No
+21.0,Femenino,Barranquilla,4.27,38.0,2.21,6.0,No,Si,Si
+23.0,Masculino,Galapa,2.67,35.0,2.17,3.0,Si,Si,Si
+24.0,Masculino,Soledad,3.96,100.0,2.85,3.0,No,No,No
+19.0,Femenino,Barranquilla,3.36,96.0,2.79,3.0,Si,Si,No
+16.0,Femenino,Soledad,4.05,35.0,2.74,,No,Si,Si
+29.0,Masculino,Malambo,2.61,2.0,4.72,4.0,No,No,Si
+16.0,Femenino,Galapa,4.68,72.0,2.75,2.0,Si,Si,Si
+25.0,Femenino,Barranquilla,4.93,7.0,2.82,3.0,Si,Si,Si
+19.0,Masculino,Barranquilla,4.92,96.0,4.28,6.0,Si,Si,No
+27.0,Femenino,Barranquilla,4.37,,,6.0,Si,Si,No
+29.0,Masculino,Barranquilla,2.83,40.0,4.33,3.0,No,Si,No
+22.0,Femenino,Barranquilla,4.4,67.0,2.2,3.0,Si,No,No
+17.0,Masculino,Soledad,2.56,12.0,3.46,2.0,No,No,Si
+18.0,Masculino,,2.56,48.0,2.1,3.0,Si,No,Si
+16.0,Masculino,Malambo,3.31,,2.19,2.0,No,No,Si
+20.0,Femenino,Malambo,3.72,1.0,4.72,6.0,No,Si,No
+16.0,Masculino,,4.43,59.0,2.42,3.0,No,Si,No
+23.0,Femenino,Malambo,4.21,4.0,,5.0,No,Si,No
+16.0,Masculino,Soledad,3.61,43.0,3.23,5.0,Si,Si,No
+26.0,Masculino,Puerto Colombia,3.18,26.0,3.04,6.0,Si,Si,No
+16.0,,,4.99,31.0,4.7,2.0,No,No,Si
+17.0,,Barranquilla,3.57,20.0,2.07,5.0,Si,No,Si
+17.0,Masculino,Puerto Colombia,3.63,7.0,3.99,2.0,Si,Si,Si
+27.0,Femenino,Malambo,2.91,71.0,4.89,5.0,No,Si,No
+,Masculino,Puerto Colombia,4.49,49.0,3.68,5.0,Si,Si,No
+22.0,Masculino,Galapa,4.23,66.0,4.81,2.0,Si,No,No
+20.0,Masculino,Barranquilla,3.05,43.0,2.16,,Si,Si,No
+16.0,Masculino,Barranquilla,2.71,57.0,3.26,,No,Si,No
+16.0,Femenino,Galapa,4.2,2.0,2.78,3.0,Si,Si,Si
+18.0,Femenino,Galapa,4.14,85.0,4.19,6.0,No,No,No
+29.0,Masculino,Malambo,3.18,,4.94,4.0,Si,Si,No
+17.0,Femenino,Barranquilla,4.88,1.0,2.77,2.0,Si,No,Si
+20.0,Masculino,Puerto Colombia,2.88,86.0,3.96,4.0,Si,No,No
+27.0,Femenino,Soledad,3.58,43.0,2.59,,No,No,Si
+25.0,Masculino,Soledad,4.86,150.0,3.7,1.0,No,No,Si
+21.0,Masculino,Galapa,3.55,80.0,3.39,5.0,Si,No,No
+22.0,Masculino,Malambo,,34.0,4.92,5.0,No,No,No
+19.0,Masculino,Soledad,3.49,97.0,3.83,3.0,Si,Si,No
+22.0,Masculino,Barranquilla,3.19,86.0,3.05,6.0,No,Si,No
+26.0,Masculino,Galapa,4.96,29.0,2.34,4.0,No,Si,Si
+23.0,Femenino,Puerto Colombia,3.52,7.0,2.45,1.0,Si,No,Si
+26.0,Masculino,Galapa,4.74,21.0,2.68,5.0,Si,Si,Si
+16.0,Femenino,Puerto Colombia,3.07,43.0,2.75,6.0,Si,No,No
+21.0,Masculino,Galapa,3.03,57.0,4.55,4.0,Si,No,No
+23.0,,Galapa,2.58,35.0,3.68,5.0,No,No,Si
+20.0,Femenino,Galapa,4.13,68.0,3.57,5.0,No,Si,No
+19.0,Femenino,Puerto Colombia,3.42,76.0,2.34,1.0,No,,Si
+17.0,Masculino,Puerto Colombia,4.66,92.0,4.58,1.0,,No,No
+21.0,Masculino,Galapa,3.68,30.0,,5.0,Si,Si,No
+21.0,Femenino,Soledad,4.92,46.0,2.2,2.0,No,Si,Si
+26.0,Masculino,Malambo,2.96,54.0,4.12,5.0,Si,No,No
+,Femenino,Malambo,4.67,79.0,3.63,6.0,No,No,No
+24.0,Masculino,Malambo,4.44,61.0,2.25,5.0,No,Si,No
+27.0,Femenino,,4.43,29.0,3.37,3.0,No,Si,No
+26.0,Femenino,Puerto Colombia,4.61,54.0,3.45,3.0,No,Si,No
+21.0,Masculino,Soledad,4.4,15.0,2.5,3.0,No,No,Si
+28.0,Femenino,Malambo,4.07,11.0,4.84,2.0,Si,Si,Si
+18.0,Masculino,Malambo,2.83,16.0,4.55,2.0,Si,Si,Si
+19.0,Femenino,Galapa,2.58,15.0,4.01,5.0,Si,Si,Si
+27.0,,Puerto Colombia,4.8,11.0,3.39,3.0,No,No,No
+26.0,Masculino,,4.04,7.0,3.24,2.0,No,Si,Si
+19.0,Masculino,Soledad,,83.0,3.95,1.0,No,Si,No
+18.0,,Soledad,3.7,2.0,3.64,,No,Si,No
+25.0,Femenino,Malambo,2.79,15.0,2.19,6.0,Si,Si,Si
+18.0,Masculino,Puerto Colombia,2.81,29.0,3.54,4.0,,Si,Si
+18.0,Femenino,Soledad,,22.0,4.42,5.0,No,No,No
+19.0,Femenino,Galapa,3.58,91.0,3.38,4.0,No,No,
+22.0,Masculino,Soledad,3.0,4.0,2.16,3.0,No,No,Si
+19.0,Masculino,Barranquilla,3.73,83.0,4.36,4.0,Si,Si,No
+24.0,Femenino,Barranquilla,2.66,64.0,2.6,3.0,Si,No,Si
+16.0,Femenino,Puerto Colombia,3.95,,2.78,1.0,Si,No,Si
+23.0,Masculino,Malambo,3.17,20.0,2.49,4.0,No,No,Si
+22.0,Masculino,Puerto Colombia,4.49,150.0,2.99,5.0,No,Si,No
+17.0,Masculino,Puerto Colombia,3.28,69.0,4.27,3.0,Si,Si,No
+23.0,Masculino,Puerto Colombia,3.64,21.0,3.56,5.0,No,No,No
+16.0,Masculino,Puerto Colombia,2.53,81.0,2.61,2.0,Si,No,Si
+26.0,Femenino,Galapa,2.68,71.0,4.63,3.0,No,Si,No
+27.0,Femenino,Galapa,3.48,31.0,4.64,4.0,Si,Si,No
+24.0,Femenino,Soledad,,32.0,4.61,3.0,No,No,No
+24.0,Femenino,Barranquilla,4.0,15.0,2.72,5.0,Si,Si,Si
+17.0,Masculino,Puerto Colombia,3.23,75.0,3.35,1.0,Si,No,No
+22.0,Masculino,Soledad,4.24,37.0,4.95,3.0,Si,Si,No
+29.0,Masculino,Barranquilla,4.65,97.0,4.32,4.0,Si,No,No
+25.0,Femenino,Malambo,4.45,150.0,2.08,2.0,Si,No,Si
+18.0,Femenino,Galapa,2.6,35.0,2.2,6.0,Si,Si,Si
+43.0,Masculino,Barranquilla,3.7,150.0,3.39,1.0,No,No,No
+27.0,Masculino,Malambo,2.76,22.0,4.73,2.0,No,No,
+25.0,Femenino,Barranquilla,3.11,65.0,3.62,3.0,No,No,No
+24.0,Femenino,Galapa,4.97,84.0,3.49,5.0,Si,Si,No
+19.0,Masculino,Galapa,2.86,1.0,2.32,5.0,Si,Si,Si
+27.0,Masculino,Soledad,3.75,90.0,3.97,4.0,No,Si,No
+16.0,Femenino,Puerto Colombia,4.05,72.0,4.47,5.0,Si,No,No
+17.0,Masculino,Barranquilla,4.26,64.0,3.14,1.0,,Si,No
+16.0,Masculino,Barranquilla,3.9,74.0,4.33,5.0,Si,No,
+29.0,Masculino,Malambo,2.52,66.0,4.89,4.0,Si,No,No
+27.0,,Galapa,3.32,51.0,2.61,6.0,Si,Si,No
+20.0,Femenino,Barranquilla,3.79,61.0,3.57,3.0,No,Si,No
+20.0,Femenino,Galapa,2.72,22.0,2.86,3.0,No,No,Si
+,Femenino,Barranquilla,3.38,25.0,4.38,5.0,No,No,No
+22.0,Femenino,Soledad,2.58,67.0,3.73,2.0,No,Si,Si
+24.0,Femenino,Puerto Colombia,2.7,81.0,3.9,3.0,No,Si,No
+24.0,Femenino,Barranquilla,3.49,54.0,4.39,6.0,Si,Si,No
+18.0,Masculino,Galapa,2.83,5.0,3.19,5.0,Si,No,Si
+18.0,Masculino,Soledad,3.92,34.0,4.75,4.0,Si,No,No
+18.0,Masculino,Barranquilla,4.22,21.0,3.6,6.0,Si,,No
+19.0,Masculino,Malambo,4.5,42.0,2.47,5.0,No,No,No
+23.0,Masculino,Puerto Colombia,3.0,14.0,4.09,6.0,No,,No
+21.0,Masculino,Barranquilla,2.92,85.0,4.38,3.0,No,Si,No
+23.0,Masculino,Soledad,2.76,59.0,2.95,4.0,Si,Si,Si
+,Femenino,Malambo,4.09,100.0,4.57,5.0,No,No,No
+23.0,Femenino,Soledad,4.27,11.0,4.72,1.0,Si,No,Si
+19.0,Masculino,Soledad,,48.0,2.83,4.0,No,Si,Si
+26.0,Masculino,Malambo,4.84,41.0,4.95,1.0,No,Si,No
+16.0,Femenino,Soledad,2.63,37.0,2.42,6.0,,Si,Si
+23.0,Masculino,Malambo,3.85,81.0,2.61,2.0,Si,Si,Si
+19.0,Masculino,Barranquilla,4.27,44.0,2.55,4.0,No,No,No
+21.0,Femenino,Malambo,4.68,34.0,4.68,6.0,No,Si,No
+23.0,Masculino,Malambo,4.29,29.0,3.96,1.0,Si,No,Si
+40.0,Femenino,Puerto Colombia,4.5,87.0,2.46,3.0,No,Si,No
+29.0,Masculino,Malambo,3.35,29.0,3.32,3.0,No,Si,No
+18.0,Femenino,Malambo,4.54,77.0,3.85,2.0,Si,Si,No
+29.0,Femenino,Barranquilla,2.7,5.0,2.25,4.0,No,No,Si
+42.0,Femenino,Puerto Colombia,4.74,66.0,4.65,,Si,No,No
+18.0,Masculino,Galapa,3.87,79.0,4.41,4.0,No,Si,No
+24.0,Femenino,Barranquilla,4.54,6.0,3.52,6.0,Si,No,No
+28.0,Masculino,Barranquilla,3.63,51.0,4.9,2.0,No,No,No
+17.0,Masculino,Galapa,4.11,13.0,3.25,4.0,Si,Si,No
+29.0,Masculino,Malambo,3.82,72.0,4.95,6.0,No,Si,No
+17.0,Masculino,Soledad,4.33,14.0,4.0,3.0,Si,No,No
+17.0,Femenino,Puerto Colombia,,20.0,3.9,1.0,No,No,Si
+21.0,Femenino,Soledad,2.65,34.0,2.5,6.0,No,No,Si
+18.0,Masculino,Galapa,3.12,65.0,4.65,3.0,No,Si,No
+28.0,Masculino,Barranquilla,2.9,90.0,3.28,3.0,No,Si,No
+24.0,Femenino,Barranquilla,4.68,1.0,2.49,1.0,No,No,Si
+19.0,Masculino,Puerto Colombia,3.05,34.0,2.04,3.0,No,Si,Si
+16.0,Femenino,Barranquilla,4.94,81.0,3.68,2.0,No,Si,No
+19.0,Masculino,Barranquilla,3.34,77.0,3.58,1.0,No,No,No
+16.0,Masculino,Puerto Colombia,2.96,19.0,4.16,3.0,No,No,Si
+29.0,Femenino,Puerto Colombia,4.47,81.0,4.67,5.0,Si,Si,No
+20.0,Masculino,Galapa,4.15,,2.24,6.0,Si,Si,Si
+19.0,Femenino,Barranquilla,3.75,24.0,4.19,,No,No,No
+23.0,Masculino,,3.89,65.0,2.56,2.0,Si,Si,Si
+23.0,Masculino,Galapa,4.3,24.0,4.57,4.0,No,Si,No
+22.0,Masculino,Malambo,3.07,53.0,4.46,3.0,No,No,No
+18.0,Femenino,Malambo,4.99,32.0,3.62,4.0,Si,No,No
+16.0,Masculino,Malambo,4.94,35.0,4.13,5.0,No,Si,No
+16.0,Masculino,Galapa,4.13,94.0,2.94,3.0,No,Si,No
+27.0,Masculino,Barranquilla,3.0,13.0,3.41,1.0,Si,Si,Si
+26.0,Masculino,Galapa,4.2,64.0,4.46,4.0,Si,No,No
+18.0,Femenino,Galapa,2.68,79.0,3.38,5.0,No,Si,No
+21.0,Femenino,Malambo,2.58,53.0,3.07,1.0,Si,Si,Si
+22.0,Masculino,Soledad,3.14,51.0,3.48,1.0,Si,No,No
+21.0,Femenino,Barranquilla,3.66,2.0,4.48,1.0,No,No,Si
+29.0,Masculino,Malambo,4.67,98.0,3.01,1.0,Si,Si,No
+29.0,Masculino,Soledad,4.32,40.0,2.52,3.0,Si,No,No
+21.0,Masculino,Soledad,4.36,5.0,4.14,6.0,No,,No
+21.0,Femenino,,3.56,24.0,4.48,3.0,Si,Si,No
+28.0,Femenino,Barranquilla,3.36,12.0,2.3,3.0,Si,No,
+18.0,Femenino,Soledad,3.43,97.0,2.72,5.0,No,No,No
+21.0,Femenino,Malambo,4.97,7.0,2.43,5.0,No,Si,Si
+23.0,Femenino,Puerto Colombia,2.6,20.0,3.04,6.0,No,No,Si
+26.0,Femenino,Barranquilla,4.67,97.0,3.35,5.0,Si,Si,No
+26.0,Femenino,Galapa,,67.0,4.25,2.0,No,Si,No
+17.0,Femenino,Malambo,3.6,24.0,3.95,6.0,No,No,No
+20.0,Femenino,Soledad,4.31,78.0,3.86,5.0,Si,No,No
+29.0,Masculino,Soledad,3.72,67.0,3.06,6.0,No,No,No
+16.0,Femenino,Malambo,4.68,44.0,4.52,3.0,No,Si,No
+27.0,Femenino,Soledad,4.75,59.0,3.41,3.0,No,No,No
+16.0,Femenino,Puerto Colombia,3.55,11.0,,6.0,No,Si,No
+20.0,Femenino,Barranquilla,3.19,31.0,3.9,2.0,Si,No,Si
+27.0,Femenino,Puerto Colombia,3.98,95.0,2.38,2.0,No,No,Si
+28.0,Femenino,Soledad,4.78,91.0,4.03,6.0,No,No,No
+18.0,Femenino,Galapa,3.03,12.0,2.98,5.0,Si,Si,Si
+19.0,Femenino,Barranquilla,4.06,30.0,4.06,4.0,No,No,No
+18.0,Femenino,Barranquilla,4.08,77.0,2.21,2.0,Si,No,Si
+16.0,Femenino,Malambo,4.33,19.0,2.52,1.0,Si,Si,Si
+16.0,Femenino,Malambo,2.83,17.0,4.57,,Si,Si,Si
+27.0,Masculino,Galapa,4.29,92.0,2.68,6.0,No,No,No
+27.0,Masculino,Barranquilla,4.77,59.0,4.51,1.0,Si,No,No
+29.0,Femenino,Galapa,2.95,62.0,2.84,6.0,Si,No,Si
+28.0,Femenino,Malambo,3.09,5.0,3.93,3.0,Si,Si,No
+29.0,Masculino,Malambo,4.93,31.0,4.08,,No,Si,No
+20.0,Femenino,Barranquilla,2.95,92.0,3.54,2.0,No,Si,Si
+21.0,Masculino,Puerto Colombia,4.64,42.0,2.92,2.0,No,Si,Si
+18.0,Masculino,Soledad,3.73,1.0,2.64,1.0,No,No,Si
+27.0,Masculino,Malambo,3.12,59.0,2.1,6.0,No,Si,No
+24.0,Masculino,Malambo,4.68,22.0,2.91,3.0,No,Si,Si
+20.0,Masculino,Puerto Colombia,3.61,82.0,3.96,1.0,No,Si,No
+23.0,Femenino,Puerto Colombia,3.79,30.0,4.81,4.0,Si,No,No
+28.0,Masculino,Galapa,3.4,4.0,4.61,1.0,Si,No,Si
+16.0,Femenino,Galapa,3.98,,4.3,5.0,Si,Si,No
+29.0,Femenino,Soledad,2.91,33.0,4.37,1.0,Si,Si,Si
+20.0,Masculino,Soledad,3.48,9.0,3.99,5.0,No,No,No
+18.0,Masculino,Barranquilla,4.92,88.0,2.78,5.0,Si,No,No
+27.0,Femenino,Galapa,3.15,1.0,4.72,5.0,Si,No,No
+16.0,Masculino,Malambo,4.14,10.0,4.01,4.0,Si,No,No
+19.0,Masculino,Galapa,3.31,49.0,3.68,1.0,Si,No,No
+28.0,Femenino,Malambo,4.43,30.0,2.33,1.0,No,No,Si
+,Femenino,Puerto Colombia,2.83,55.0,3.34,4.0,No,No,No
+22.0,Masculino,Galapa,4.92,78.0,3.38,3.0,No,No,No
+16.0,Femenino,Puerto Colombia,3.63,72.0,4.59,2.0,Si,Si,No
+18.0,Masculino,Soledad,3.09,86.0,3.64,1.0,No,Si,No
+17.0,Masculino,Soledad,2.68,82.0,3.14,2.0,Si,Si,Si
+24.0,Masculino,Barranquilla,,8.0,4.93,6.0,No,Si,
+25.0,Femenino,Galapa,3.8,,2.33,6.0,No,Si,No
+21.0,Femenino,Puerto Colombia,3.34,20.0,3.27,4.0,No,Si,No
+25.0,Femenino,Malambo,4.57,72.0,2.13,6.0,No,No,No
+18.0,Femenino,Soledad,3.58,27.0,4.22,6.0,No,No,No
+23.0,Femenino,Soledad,3.12,61.0,4.75,3.0,Si,Si,No
+29.0,Masculino,Malambo,4.04,6.0,2.84,3.0,No,Si,Si
+23.0,Masculino,Puerto Colombia,4.27,79.0,4.58,3.0,Si,No,No
+17.0,Masculino,Puerto Colombia,2.92,15.0,2.88,6.0,Si,No,Si
+21.0,Masculino,Galapa,2.92,96.0,4.73,4.0,Si,No,No
+,Femenino,Galapa,2.59,3.0,4.26,5.0,Si,Si,Si
+17.0,Masculino,Barranquilla,4.34,3.0,4.41,5.0,Si,No,No
+26.0,Femenino,Soledad,4.16,39.0,2.05,2.0,No,Si,Si
+25.0,Masculino,Galapa,3.69,16.0,4.89,5.0,No,Si,No
+17.0,Femenino,Puerto Colombia,4.61,100.0,4.18,5.0,No,No,No
+25.0,Femenino,Malambo,4.51,51.0,2.91,3.0,No,No,No
+16.0,Masculino,Puerto Colombia,3.96,92.0,4.49,3.0,Si,Si,No
+23.0,Masculino,Soledad,4.67,51.0,2.84,6.0,No,No,No
+16.0,Masculino,Puerto Colombia,3.01,35.0,4.62,2.0,No,No,Si
+24.0,Masculino,Barranquilla,2.78,37.0,2.34,1.0,Si,Si,Si
+26.0,Femenino,Soledad,3.17,49.0,4.11,2.0,Si,No,No
+,Masculino,Malambo,2.64,62.0,3.62,2.0,No,Si,Si
+22.0,Masculino,Barranquilla,3.83,100.0,2.29,4.0,No,Si,No
+36.0,Femenino,Soledad,4.84,62.0,2.73,6.0,Si,No,No
+25.0,Masculino,Malambo,2.6,61.0,2.04,4.0,No,Si,Si
+22.0,Masculino,Barranquilla,2.81,98.0,3.41,2.0,No,Si,Si
+25.0,Masculino,Barranquilla,3.63,6.0,2.9,2.0,No,No,Si
+18.0,Masculino,Soledad,4.83,26.0,3.8,2.0,No,No,Si
+17.0,Masculino,Galapa,3.29,91.0,2.89,5.0,Si,No,No
+24.0,Femenino,Barranquilla,3.77,85.0,2.9,4.0,Si,Si,No
+23.0,Masculino,Barranquilla,2.6,13.0,4.23,2.0,Si,Si,Si
+28.0,Masculino,Malambo,2.87,70.0,2.14,3.0,No,No,Si
+27.0,Masculino,Puerto Colombia,4.97,100.0,4.71,6.0,No,Si,No
+25.0,Masculino,Soledad,4.91,85.0,4.56,6.0,No,No,No
+22.0,Masculino,Soledad,2.51,4.0,4.0,3.0,No,No,Si
+24.0,Femenino,Galapa,4.88,54.0,3.78,6.0,No,Si,No
+19.0,Masculino,Galapa,4.1,1.0,4.68,5.0,Si,No,No
+28.0,Femenino,Soledad,4.67,61.0,2.56,5.0,No,Si,No
+19.0,Femenino,Galapa,3.64,90.0,2.24,1.0,No,Si,Si
+16.0,Masculino,Malambo,3.79,,2.72,1.0,Si,No,Si
+23.0,Masculino,Soledad,3.72,78.0,4.38,1.0,No,Si,No
+29.0,Masculino,Galapa,4.17,20.0,2.1,6.0,Si,No,Si
+29.0,Masculino,Soledad,2.85,9.0,3.75,5.0,Si,Si,Si
+27.0,Femenino,Puerto Colombia,2.57,86.0,4.99,5.0,Si,Si,No
+18.0,Masculino,Barranquilla,3.27,57.0,4.57,5.0,Si,Si,No
+22.0,Masculino,Soledad,4.26,38.0,3.56,3.0,Si,No,No
+27.0,Masculino,Barranquilla,3.0,4.0,2.19,5.0,No,Si,Si
+17.0,Masculino,Galapa,4.18,64.0,4.49,3.0,Si,No,No
+17.0,Masculino,Barranquilla,4.92,12.0,3.8,1.0,Si,Si,Si
+22.0,Masculino,Soledad,2.73,84.0,2.34,1.0,No,Si,Si
+21.0,Femenino,Puerto Colombia,4.18,89.0,2.28,6.0,No,No,No
+18.0,Femenino,Galapa,3.61,84.0,4.73,1.0,,No,No
+24.0,Masculino,Soledad,4.67,52.0,4.01,6.0,No,No,No
+25.0,Masculino,Galapa,,81.0,4.49,2.0,No,No,Si
+29.0,Masculino,Malambo,4.23,100.0,4.64,2.0,Si,No,No
+28.0,Femenino,Barranquilla,4.6,44.0,3.72,4.0,Si,Si,No
+21.0,Masculino,Malambo,4.86,31.0,3.55,6.0,No,Si,No
